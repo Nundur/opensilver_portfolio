@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ElsoProba.Browser/ElsoProba.Browser.csproj" />
+  <Project Path="ElsoProba/ElsoProba.csproj" />
+  <Project Path="ElsoProba.Simulator/ElsoProba.Simulator.csproj" />
+</Solution>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<Project ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <Import Project="$(NuGetPackageRoot)microsoft.web.webview2\1.0.2739.15\build\Microsoft.Web.WebView2.targets" Condition="Exists('$(NuGetPackageRoot)microsoft.web.webview2\1.0.2739.15\build\Microsoft.Web.WebView2.targets')" />
+    <Import Project="$(NuGetPackageRoot)microsoft.extensions.configuration.binder\11.0.0\buildTransitive\netstandard2.0\Microsoft.Extensions.Configuration.Binder.targets" Condition="Exists('$(NuGetPackageRoot)microsoft.extensions.configuration.binder\11.0.0\buildTransitive\netstandard2.0\Microsoft.Extensions.Configuration.Binder.targets')" />
+    <Import Project="$(NuGetPackageRoot)microsoft.aspnetcore.components.analyzers\11.0.0\buildTransitive\netstandard2.0\Microsoft.AspNetCore.Components.Analyzers.targets" Condition="Exists('$(NuGetPackageRoot)microsoft.aspnetcore.components.analyzers\11.0.0\buildTransitive\netstandard2.0\Microsoft.AspNetCore.Components.Analyzers.targets')" />
+    <Import Project="$(NuGetPackageRoot)microsoft.aspnetcore.components.webview\11.0.0\buildTransitive\Microsoft.AspNetCore.Components.WebView.targets" Condition="Exists('$(NuGetPackageRoot)microsoft.aspnetcore.components.webview\11.0.0\buildTransitive\Microsoft.AspNetCore.Components.WebView.targets')" />
+    <Import Project="$(NuGetPackageRoot)opensilver.simulator\3.4.1\build\OpenSilver.Simulator.targets" Condition="Exists('$(NuGetPackageRoot)opensilver.simulator\3.4.1\build\OpenSilver.Simulator.targets')" />
+  </ImportGroup>
+</Project>

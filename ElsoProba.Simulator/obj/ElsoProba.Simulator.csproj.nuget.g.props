@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<Project ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <RestoreSuccess Condition=" '$(RestoreSuccess)' == '' ">True</RestoreSuccess>
+    <RestoreTool Condition=" '$(RestoreTool)' == '' ">NuGet</RestoreTool>
+    <ProjectAssetsFile Condition=" '$(ProjectAssetsFile)' == '' ">$(MSBuildThisFileDirectory)project.assets.json</ProjectAssetsFile>
+    <NuGetPackageRoot Condition=" '$(NuGetPackageRoot)' == '' ">$(UserProfile)\.nuget\packages\</NuGetPackageRoot>
+    <NuGetPackageFolders Condition=" '$(NuGetPackageFolders)' == '' ">C:\Users\Nandi\.nuget\packages\;C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages</NuGetPackageFolders>
+    <NuGetProjectStyle Condition=" '$(NuGetProjectStyle)' == '' ">PackageReference</NuGetProjectStyle>
+    <NuGetToolVersion Condition=" '$(NuGetToolVersion)' == '' ">7.0.0</NuGetToolVersion>
+  </PropertyGroup>
+  <ItemGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <SourceRoot Include="C:\Users\Nandi\.nuget\packages\" />
+    <SourceRoot Include="C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages\" />
+  </ItemGroup>
+  <ItemGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <None Include="$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\interop_debug_root.html" Condition="Exists('$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\interop_debug_root.html')">
+      <NuGetPackageId>OpenSilver.Simulator</NuGetPackageId>
+      <NuGetPackageVersion>3.4.1</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <TargetPath>interop_debug_root.html</TargetPath>
+      <Private>True</Private>
+      <Link>interop_debug_root.html</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\js_css\cshtml5.css" Condition="Exists('$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\js_css\cshtml5.css')">
+      <NuGetPackageId>OpenSilver.Simulator</NuGetPackageId>
+      <NuGetPackageVersion>3.4.1</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <TargetPath>js_css\cshtml5.css</TargetPath>
+      <DestinationSubDirectory>js_css\</DestinationSubDirectory>
+      <Private>True</Private>
+      <Link>js_css\cshtml5.css</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\js_css\cshtml5.js" Condition="Exists('$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\js_css\cshtml5.js')">
+      <NuGetPackageId>OpenSilver.Simulator</NuGetPackageId>
+      <NuGetPackageVersion>3.4.1</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <TargetPath>js_css\cshtml5.js</TargetPath>
+      <DestinationSubDirectory>js_css\</DestinationSubDirectory>
+      <Private>True</Private>
+      <Link>js_css\cshtml5.js</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\js_css\filesaver.min.js" Condition="Exists('$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\js_css\filesaver.min.js')">
+      <NuGetPackageId>OpenSilver.Simulator</NuGetPackageId>
+      <NuGetPackageVersion>3.4.1</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <TargetPath>js_css\filesaver.min.js</TargetPath>
+      <DestinationSubDirectory>js_css\</DestinationSubDirectory>
+      <Private>True</Private>
+      <Link>js_css\filesaver.min.js</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\js_css\html-to-image.js" Condition="Exists('$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\js_css\html-to-image.js')">
+      <NuGetPackageId>OpenSilver.Simulator</NuGetPackageId>
+      <NuGetPackageVersion>3.4.1</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <TargetPath>js_css\html-to-image.js</TargetPath>
+      <DestinationSubDirectory>js_css\</DestinationSubDirectory>
+      <Private>True</Private>
+      <Link>js_css\html-to-image.js</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\js_css\opensilver.js" Condition="Exists('$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\js_css\opensilver.js')">
+      <NuGetPackageId>OpenSilver.Simulator</NuGetPackageId>
+      <NuGetPackageVersion>3.4.1</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <TargetPath>js_css\opensilver.js</TargetPath>
+      <DestinationSubDirectory>js_css\</DestinationSubDirectory>
+      <Private>True</Private>
+      <Link>js_css\opensilver.js</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\js_css\quill.core.css" Condition="Exists('$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\js_css\quill.core.css')">
+      <NuGetPackageId>OpenSilver.Simulator</NuGetPackageId>
+      <NuGetPackageVersion>3.4.1</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <TargetPath>js_css\quill.core.css</TargetPath>
+      <DestinationSubDirectory>js_css\</DestinationSubDirectory>
+      <Private>True</Private>
+      <Link>js_css\quill.core.css</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\js_css\quill.min.js" Condition="Exists('$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\js_css\quill.min.js')">
+      <NuGetPackageId>OpenSilver.Simulator</NuGetPackageId>
+      <NuGetPackageVersion>3.4.1</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <TargetPath>js_css\quill.min.js</TargetPath>
+      <DestinationSubDirectory>js_css\</DestinationSubDirectory>
+      <Private>True</Private>
+      <Link>js_css\quill.min.js</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\simulator_root.html" Condition="Exists('$(NuGetPackageRoot)opensilver.simulator\3.4.1\contentFiles\any\any\simulator_root.html')">
+      <NuGetPackageId>OpenSilver.Simulator</NuGetPackageId>
+      <NuGetPackageVersion>3.4.1</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <TargetPath>simulator_root.html</TargetPath>
+      <Private>True</Private>
+      <Link>simulator_root.html</Link>
+    </None>
+  </ItemGroup>
+  <PropertyGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <PkgOpenSilver Condition=" '$(PkgOpenSilver)' == '' ">C:\Users\Nandi\.nuget\packages\opensilver\3.4.1</PkgOpenSilver>
+    <PkgMicrosoft_Xaml_Behaviors_Wpf Condition=" '$(PkgMicrosoft_Xaml_Behaviors_Wpf)' == '' ">C:\Users\Nandi\.nuget\packages\microsoft.xaml.behaviors.wpf\1.1.19</PkgMicrosoft_Xaml_Behaviors_Wpf>
+    <PkgMicrosoft_Web_WebView2 Condition=" '$(PkgMicrosoft_Web_WebView2)' == '' ">C:\Users\Nandi\.nuget\packages\microsoft.web.webview2\1.0.2739.15</PkgMicrosoft_Web_WebView2>
+    <PkgMahApps_Metro Condition=" '$(PkgMahApps_Metro)' == '' ">C:\Users\Nandi\.nuget\packages\mahapps.metro\2.4.11</PkgMahApps_Metro>
+    <PkgOpenSilver_Simulator Condition=" '$(PkgOpenSilver_Simulator)' == '' ">C:\Users\Nandi\.nuget\packages\opensilver.simulator\3.4.1</PkgOpenSilver_Simulator>
+  </PropertyGroup>
+</Project>

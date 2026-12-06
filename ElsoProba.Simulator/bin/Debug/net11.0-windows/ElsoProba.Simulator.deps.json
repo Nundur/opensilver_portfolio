@@ -1,0 +1,841 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "ElsoProba.Simulator/1.0.0": {
+        "dependencies": {
+          "ElsoProba": "1.0.0",
+          "OpenSilver.Simulator": "3.4.1",
+          "Microsoft.Web.WebView2.Core": "1.0.2739.15",
+          "Microsoft.Web.WebView2.WinForms": "1.0.2739.15",
+          "Microsoft.Web.WebView2.Wpf": "1.0.2739.15"
+        },
+        "runtime": {
+          "ElsoProba.Simulator.dll": {}
+        }
+      },
+      "ControlzEx/4.4.0": {
+        "dependencies": {
+          "Microsoft.Xaml.Behaviors.Wpf": "1.1.19"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/ControlzEx.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.4.0.50",
+            "localPath": "ControlzEx.dll"
+          }
+        }
+      },
+      "MahApps.Metro/2.4.11": {
+        "dependencies": {
+          "ControlzEx": "4.4.0"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/MahApps.Metro.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.4.11.0",
+            "localPath": "MahApps.Metro.dll"
+          }
+        },
+        "resources": {
+          "lib/netcoreapp3.1/de/MahApps.Metro.resources.dll": {
+            "locale": "de",
+            "localPath": "de/MahApps.Metro.resources.dll"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Authorization/11.0.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Metadata": "11.0.0",
+          "Microsoft.Extensions.Diagnostics": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.AspNetCore.Authorization.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.AspNetCore.Authorization.dll"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components/11.0.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Authorization": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.AspNetCore.Components.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.AspNetCore.Components.dll"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components.Forms/11.0.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components": "11.0.0",
+          "Microsoft.Extensions.Validation": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.AspNetCore.Components.Forms.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.AspNetCore.Components.Forms.dll"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components.Web/11.0.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components": "11.0.0",
+          "Microsoft.AspNetCore.Components.Forms": "11.0.0",
+          "Microsoft.Extensions.DependencyInjection": "11.0.0",
+          "Microsoft.JSInterop": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.AspNetCore.Components.Web.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.AspNetCore.Components.Web.dll"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components.WebView/11.0.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Web": "11.0.0",
+          "Microsoft.Extensions.Configuration.Binder": "11.0.0",
+          "Microsoft.Extensions.Configuration.Json": "11.0.0",
+          "Microsoft.Extensions.FileProviders.Composite": "11.0.0",
+          "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
+          "Microsoft.Extensions.Logging": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.AspNetCore.Components.WebView.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.AspNetCore.Components.WebView.dll"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Metadata/11.0.0": {
+        "runtime": {
+          "lib/net11.0/Microsoft.AspNetCore.Metadata.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.AspNetCore.Metadata.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration/11.0.0": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Binder/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.Binder.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.Binder.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.FileExtensions/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0",
+          "Microsoft.Extensions.FileProviders.Physical": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.FileExtensions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.FileExtensions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Json/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0",
+          "Microsoft.Extensions.Configuration.FileExtensions": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.Json.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Configuration.Json.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/11.0.0": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.DependencyInjection.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Diagnostics/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.0",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Diagnostics.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Diagnostics.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileProviders.Composite/11.0.0": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.FileProviders.Composite.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.FileProviders.Composite.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileProviders.Embedded/11.0.0": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.FileProviders.Embedded.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.FileProviders.Embedded.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileProviders.Physical/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.FileSystemGlobbing": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.FileProviders.Physical.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.FileProviders.Physical.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileSystemGlobbing/11.0.0": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.FileSystemGlobbing.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.FileSystemGlobbing.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Localization.Abstractions/11.0.0": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Localization.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Localization.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Logging.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Logging.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.ObjectPool/10.0.13": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.ObjectPool.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1326.50504",
+            "localPath": "Microsoft.Extensions.ObjectPool.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Options.ConfigurationExtensions/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Binder": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Options.ConfigurationExtensions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Validation/11.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Localization.Abstractions": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Validation.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.Extensions.Validation.dll"
+          }
+        }
+      },
+      "Microsoft.JSInterop/11.0.0": {
+        "runtime": {
+          "lib/net11.0/Microsoft.JSInterop.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.JSInterop.dll"
+          }
+        }
+      },
+      "Microsoft.Web.WebView2/1.0.2739.15": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/WebView2Loader.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "1.0.2739.15",
+            "localPath": "runtimes/win-arm64/native/WebView2Loader.dll"
+          },
+          "runtimes/win-x64/native/WebView2Loader.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "1.0.2739.15",
+            "localPath": "runtimes/win-x64/native/WebView2Loader.dll"
+          },
+          "runtimes/win-x86/native/WebView2Loader.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "1.0.2739.15",
+            "localPath": "runtimes/win-x86/native/WebView2Loader.dll"
+          }
+        }
+      },
+      "Microsoft.Web.WebView2.DevToolsProtocolExtension/1.0.2271": {
+        "dependencies": {
+          "Microsoft.Web.WebView2": "1.0.2739.15"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/Microsoft.Web.WebView2.DevToolsProtocolExtension.dll": {
+            "assemblyVersion": "1.0.2271.0",
+            "fileVersion": "1.0.2271.0",
+            "localPath": "Microsoft.Web.WebView2.DevToolsProtocolExtension.dll"
+          }
+        }
+      },
+      "Microsoft.Xaml.Behaviors.Wpf/1.1.19": {
+        "runtime": {
+          "lib/netcoreapp3.0/Microsoft.Xaml.Behaviors.dll": {
+            "assemblyVersion": "1.1.0.0",
+            "fileVersion": "1.1.19.35512",
+            "localPath": "Microsoft.Xaml.Behaviors.dll"
+          }
+        }
+      },
+      "OpenSilver/3.4.1": {
+        "dependencies": {
+          "Microsoft.JSInterop": "11.0.0",
+          "System.ComponentModel.Composition": "10.0.0",
+          "System.ServiceModel.Primitives": "10.1.0"
+        },
+        "runtime": {
+          "lib/net10.0/OpenSilver.Browser.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Browser.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Data.DataForm.Toolkit.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Data.DataForm.Toolkit.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Data.Input.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Data.Input.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Data.Toolkit.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Data.Toolkit.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Data.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Data.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.DataVisualization.Toolkit.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.DataVisualization.Toolkit.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Input.Toolkit.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Input.Toolkit.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Input.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Input.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Layout.Toolkit.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Layout.Toolkit.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Navigation.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Navigation.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Theming.Toolkit.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Theming.Toolkit.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Toolkit.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Toolkit.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.dll"
+          },
+          "lib/net10.0/OpenSilver.Data.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Data.dll"
+          },
+          "lib/net10.0/OpenSilver.Expression.Effects.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Expression.Effects.dll"
+          },
+          "lib/net10.0/OpenSilver.Expression.Interactions.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Expression.Interactions.dll"
+          },
+          "lib/net10.0/OpenSilver.Interactivity.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Interactivity.dll"
+          },
+          "lib/net10.0/OpenSilver.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.dll"
+          },
+          "lib/net10.0/System.ComponentModel.Composition.Initialization.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "System.ComponentModel.Composition.Initialization.dll"
+          }
+        },
+        "resources": {
+          "lib/net10.0/fr/OpenSilver.resources.dll": {
+            "locale": "fr",
+            "localPath": "fr/OpenSilver.resources.dll"
+          }
+        }
+      },
+      "OpenSilver.Simulator/3.4.1": {
+        "dependencies": {
+          "MahApps.Metro": "2.4.11",
+          "Microsoft.AspNetCore.Components.WebView": "11.0.0",
+          "Microsoft.Web.WebView2": "1.0.2739.15",
+          "Microsoft.Web.WebView2.DevToolsProtocolExtension": "1.0.2271",
+          "OpenSilver": "3.4.1"
+        },
+        "runtime": {
+          "lib/net11.0-windows7.0/OpenSilver.Simulator.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Simulator.dll"
+          }
+        }
+      },
+      "System.ComponentModel.Composition/10.0.0": {
+        "runtime": {
+          "lib/net10.0/System.ComponentModel.Composition.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.52411",
+            "localPath": "System.ComponentModel.Composition.dll"
+          }
+        }
+      },
+      "System.ServiceModel.Primitives/10.1.0": {
+        "dependencies": {
+          "Microsoft.Extensions.ObjectPool": "10.0.13"
+        },
+        "runtime": {
+          "lib/net10.0/System.ServiceModel.Duplex.dll": {
+            "assemblyVersion": "10.1.0.0",
+            "fileVersion": "10.100.26.51601",
+            "localPath": "System.ServiceModel.Duplex.dll"
+          },
+          "lib/net10.0/System.ServiceModel.Primitives.dll": {
+            "assemblyVersion": "10.1.0.0",
+            "fileVersion": "10.100.26.51601",
+            "localPath": "System.ServiceModel.Primitives.dll"
+          },
+          "lib/net10.0/System.ServiceModel.Security.dll": {
+            "assemblyVersion": "10.1.0.0",
+            "fileVersion": "10.100.26.51601",
+            "localPath": "System.ServiceModel.Security.dll"
+          },
+          "lib/net10.0/System.ServiceModel.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.100.26.51601",
+            "localPath": "System.ServiceModel.dll"
+          }
+        },
+        "resources": {
+          "lib/net10.0/cs/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "cs",
+            "localPath": "cs/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/de/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "de",
+            "localPath": "de/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/es/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "es",
+            "localPath": "es/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/fr/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "fr",
+            "localPath": "fr/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/it/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "it",
+            "localPath": "it/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/ja/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "ja",
+            "localPath": "ja/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/ko/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "ko",
+            "localPath": "ko/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/pl/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "pl",
+            "localPath": "pl/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/pt-BR/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "pt-BR",
+            "localPath": "pt-BR/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/ru/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "ru",
+            "localPath": "ru/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/tr/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "tr",
+            "localPath": "tr/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/zh-Hans/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "zh-Hans",
+            "localPath": "zh-Hans/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/zh-Hant/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "zh-Hant",
+            "localPath": "zh-Hant/System.ServiceModel.Primitives.resources.dll"
+          }
+        }
+      },
+      "ElsoProba/1.0.0": {
+        "dependencies": {
+          "OpenSilver": "3.4.1"
+        },
+        "runtime": {
+          "ElsoProba.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Microsoft.Web.WebView2.Core/1.0.2739.15": {
+        "runtime": {
+          "Microsoft.Web.WebView2.Core.dll": {
+            "assemblyVersion": "1.0.2739.15",
+            "fileVersion": "1.0.2739.15"
+          }
+        }
+      },
+      "Microsoft.Web.WebView2.WinForms/1.0.2739.15": {
+        "runtime": {
+          "Microsoft.Web.WebView2.WinForms.dll": {
+            "assemblyVersion": "1.0.2739.15",
+            "fileVersion": "1.0.2739.15"
+          }
+        }
+      },
+      "Microsoft.Web.WebView2.Wpf/1.0.2739.15": {
+        "runtime": {
+          "Microsoft.Web.WebView2.Wpf.dll": {
+            "assemblyVersion": "1.0.2739.15",
+            "fileVersion": "1.0.2739.15"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ElsoProba.Simulator/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ControlzEx/4.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pZ5z4hYWwE4R13UMCVs6vII//nL7hz+Nwn4oJlnsZJRGqJNy6Z9KnJiTZfly6lKFu0pMc1aWBZpx+VqFTQKP1Q==",
+      "path": "controlzex/4.4.0",
+      "hashPath": "controlzex.4.4.0.nupkg.sha512"
+    },
+    "MahApps.Metro/2.4.11": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pvk757N/ViZy+zlbB56AakryuZkts328M6pX2mMn/Z7r5ifkScDrS300zSBjLd+eGOPeHgUjH4f7cZbRiMyvQg==",
+      "path": "mahapps.metro/2.4.11",
+      "hashPath": "mahapps.metro.2.4.11.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Authorization/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SMOdCIriC6m5M/nTsdh7fgXxtjwdpyha+YGkV6d/wCEh9bQ9ghLWJFA8F0d8cYqs78Og20TOjzl92WnkHfFc5w==",
+      "path": "microsoft.aspnetcore.authorization/11.0.0",
+      "hashPath": "microsoft.aspnetcore.authorization.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-J90oVdpFebI20DlqUA4aZw/MDS4Lfa+Oymi7xvnyxJTUj1405gP+UNgFJKjGEb1eGrNv6jupGpIgmSGuoiuLgw==",
+      "path": "microsoft.aspnetcore.components/11.0.0",
+      "hashPath": "microsoft.aspnetcore.components.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.Forms/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-O7DIO/COA+YloEEcdma1czRvYNHaAeSRPc96WqMUN4kAw/TOlscfSZmcfCZw4vB/xTr0nYVv+oBAsnIEd0bLxQ==",
+      "path": "microsoft.aspnetcore.components.forms/11.0.0",
+      "hashPath": "microsoft.aspnetcore.components.forms.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.Web/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-onZWwKYMFUEctG7nfd6ICDHmmMzC9+fdBBmMPQKy8LQdgdF6PgA1AfzhzHxem2GmEmkmDDyTvzaob2hlX1dlZw==",
+      "path": "microsoft.aspnetcore.components.web/11.0.0",
+      "hashPath": "microsoft.aspnetcore.components.web.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.WebView/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VL0Um48qRB/bhXxhK4QuMFYKsFI/D4giRqa5fkvOWvBUPTrvQofCRy1lTOn+vxO2VIsSRPHv/yDc7OCi0RLt+A==",
+      "path": "microsoft.aspnetcore.components.webview/11.0.0",
+      "hashPath": "microsoft.aspnetcore.components.webview.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Metadata/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-GeyMKtWCefZ4xNSRT275sRSsKg7NoB9wkFystupbfdxdgfa8mLEiCeEl1d0UmdhqoT/PTtjy9xrGXmYbaZauEA==",
+      "path": "microsoft.aspnetcore.metadata/11.0.0",
+      "hashPath": "microsoft.aspnetcore.metadata.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VQS/GkFU9oLQmXZv0AR/zluF0YAbEAoUQ5aYMqcRc2TWeKa6m2AjInAOnDhCcoWI5a6LQUCzTcl8B3DZZaPZLg==",
+      "path": "microsoft.extensions.configuration/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Binder/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3eoaKF4Stat1PSN+KFwqmy04sM9DwGuHM1o1lHwuNFM/TqwQ+PCIvaQHS4lcT3kJl5rwvDK4w/rIlR0wc024eQ==",
+      "path": "microsoft.extensions.configuration.binder/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.binder.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.FileExtensions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ViBZDt2Y7TfVIxiWG5HKfP1KHTzsxn7a31ikZSg/1mdOfGyGAPj278v63NOU+n4UqvaOR43t9MOCUfadSohjQA==",
+      "path": "microsoft.extensions.configuration.fileextensions/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.fileextensions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Json/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-WsNcEnVlq43lXBHAXtQg1b7job819SUf9BPtJrq44vhthL9Ijl2mkRBx5L3hIU1p2AN+wiRg47yhYj+vQxEgeQ==",
+      "path": "microsoft.extensions.configuration.json/11.0.0",
+      "hashPath": "microsoft.extensions.configuration.json.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KygQMITBDDPXw7+AAgdwQvVAaTXuDsc1iCAuvhO73ERxKX+d92cdbgZmpoYF7DIUq2hfs/yO2KD87uIreRy3MA==",
+      "path": "microsoft.extensions.dependencyinjection/11.0.0",
+      "hashPath": "microsoft.extensions.dependencyinjection.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Diagnostics/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tX8piU+KbYHXIf5F70leczIWwtTkPKhyjRqjbo6D2uTA1PwrhcMD+Ls7rzqSMkx1U3osyrD4/kCrZeF13Lkgnw==",
+      "path": "microsoft.extensions.diagnostics/11.0.0",
+      "hashPath": "microsoft.extensions.diagnostics.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileProviders.Composite/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uSDuhsoL4cjMtWiSiOwqvgVLk+ZQ6DWZDH+O1gaLIG+E/oyMVzOxANDJlbWrhoJHAJncmhDO4QGsumbF5rRavw==",
+      "path": "microsoft.extensions.fileproviders.composite/11.0.0",
+      "hashPath": "microsoft.extensions.fileproviders.composite.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileProviders.Embedded/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oEAGGta0lOG28Puez9be7pcsf+138MrEqN7UNlC/S/HKVj7L0iZtUyfS1hpAKnFmqwmAUgAzyU0CU7cXrlyAiQ==",
+      "path": "microsoft.extensions.fileproviders.embedded/11.0.0",
+      "hashPath": "microsoft.extensions.fileproviders.embedded.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileProviders.Physical/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lHezhjI8zoTpltXwNy6QMr4/6lIhbXsAYZnCrgRDNNzMHCKvh+x95mkBVXLMzs8axrw7J5Cy21K8lM5YHCfgAw==",
+      "path": "microsoft.extensions.fileproviders.physical/11.0.0",
+      "hashPath": "microsoft.extensions.fileproviders.physical.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileSystemGlobbing/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ycwu/y22NK/ZyJpaFRJc4FB88mjOnsttk2AVHaKgEeShq0vodXZ4FJErpMM2Jju3r3t/2VYWrcHuIxj3ZT/aow==",
+      "path": "microsoft.extensions.filesystemglobbing/11.0.0",
+      "hashPath": "microsoft.extensions.filesystemglobbing.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Localization.Abstractions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sz8QmmJO4W/oo5ydej7LDbfD8p0HS+5oAATWQf7C9HEctoCmKDk3a/Prnz6MaRDOQ9V2wDNYq2fr4sE2gLDNIw==",
+      "path": "microsoft.extensions.localization.abstractions/11.0.0",
+      "hashPath": "microsoft.extensions.localization.abstractions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zsse8MOgo0bj2KAEsSkg9WtNAfZbHbTlGeqfhy5PGozomM3zQM0XzumSQzQ0451IWNSJWLqYaSIQEpCi2j1sCA==",
+      "path": "microsoft.extensions.logging/11.0.0",
+      "hashPath": "microsoft.extensions.logging.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.ObjectPool/10.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NX3bhcc0WitPKAVc9Zfi8jeEPClhfEmobUJM4a4bkWhJcBt5IWg6lCrItUoFy4whLjU+atXktURYCweQlR7wfg==",
+      "path": "microsoft.extensions.objectpool/10.0.13",
+      "hashPath": "microsoft.extensions.objectpool.10.0.13.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Options.ConfigurationExtensions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-s4JrxDPwxk8pE6LFVj+M5TrDHxOVIoCnQBy5lexs5uAYeggPYwAc/pSDNgVuZN14pCmZGCInygI/2ylCdLYShw==",
+      "path": "microsoft.extensions.options.configurationextensions/11.0.0",
+      "hashPath": "microsoft.extensions.options.configurationextensions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Validation/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Okzc0W3HJUAIO4ApkHz1ROFVie9TTo2J88aheX+waRZVliG9oinMh/7603D1BG/oMcIxjGwcw/o9DxSh9vDdiw==",
+      "path": "microsoft.extensions.validation/11.0.0",
+      "hashPath": "microsoft.extensions.validation.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.JSInterop/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JZlrW64sFEC8jptrWNUD/SsTiZXgH1fcAZawIUyVsAUGGg/FeEAKV8SfYh+wH8N009BAkCl38KRO/gYZu+QUhA==",
+      "path": "microsoft.jsinterop/11.0.0",
+      "hashPath": "microsoft.jsinterop.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Web.WebView2/1.0.2739.15": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hZg7vHWBg4RIiK3rhkNqX3hcBqqoVXVrrO2BVrVOiSmEgfLa7lY64G1tWh2VY84MfHIFLCAQNwn3Rwvu+ICHyw==",
+      "path": "microsoft.web.webview2/1.0.2739.15",
+      "hashPath": "microsoft.web.webview2.1.0.2739.15.nupkg.sha512"
+    },
+    "Microsoft.Web.WebView2.DevToolsProtocolExtension/1.0.2271": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-d3HP+cKpmm3Nze+Uj09aqxRtYN17UQ2P6xpyL65N63fgodx5BiBvQvNPKQo9NK+x+S3DL/AL2K6M4N1gvLl1rA==",
+      "path": "microsoft.web.webview2.devtoolsprotocolextension/1.0.2271",
+      "hashPath": "microsoft.web.webview2.devtoolsprotocolextension.1.0.2271.nupkg.sha512"
+    },
+    "Microsoft.Xaml.Behaviors.Wpf/1.1.19": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5sPWkbqImc2t1aQwIfJcKsUo7tOg1Tr8+6xVzZJB56Nzt4u9NlpcLofgdX/aRYpPKdWDA3U23Akw1KQzU5e82g==",
+      "path": "microsoft.xaml.behaviors.wpf/1.1.19",
+      "hashPath": "microsoft.xaml.behaviors.wpf.1.1.19.nupkg.sha512"
+    },
+    "OpenSilver/3.4.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vNgsG2r9tAkZ2ws+uyhZhFvvorK/R7JYCmEdS7xKcKd5tSGUfSe3aan6uWHTXS4bVRDMEhLSmtHOck1qMb0kTw==",
+      "path": "opensilver/3.4.1",
+      "hashPath": "opensilver.3.4.1.nupkg.sha512"
+    },
+    "OpenSilver.Simulator/3.4.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-UxF6tewOIbvafZ3aOjMF1OKHy7KEPkVmRXYE/ivYd6vWnFC0vcYKevnySJz0qSbN43lxy5UKJycMUxVMoNyC3g==",
+      "path": "opensilver.simulator/3.4.1",
+      "hashPath": "opensilver.simulator.3.4.1.nupkg.sha512"
+    },
+    "System.ComponentModel.Composition/10.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mRm09VxzL7aAErZzjBnX4Kag1kCWFbHiA1xdl2jQi9Dc9zeAcqXV4KC8VHe0kk8VSRMtNDlYLOnw6BiZiZ7pUA==",
+      "path": "system.componentmodel.composition/10.0.0",
+      "hashPath": "system.componentmodel.composition.10.0.0.nupkg.sha512"
+    },
+    "System.ServiceModel.Primitives/10.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aFwU1C7xHmHKGt06PMMmaPWIn3RIP/kmF7WuazlTgSMbwDYXW4wIymax+KZegm2VWWljerevIY6m8EW/F/s1rg==",
+      "path": "system.servicemodel.primitives/10.1.0",
+      "hashPath": "system.servicemodel.primitives.10.1.0.nupkg.sha512"
+    },
+    "ElsoProba/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Web.WebView2.Core/1.0.2739.15": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Web.WebView2.WinForms/1.0.2739.15": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Web.WebView2.Wpf/1.0.2739.15": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Nandi\\.nuget\\packages\\microsoft.aspnetcore.components.webview\\11.0.0\\build\\blazor.modules.json",
+      "PackagePath": "staticwebassets\\_framework\\blazor.modules.json"
+    },
+    {
+      "Id": "obj\\Debug\\net11.0-windows\\staticwebassets\\ElsoProba.Simulator.PackageAssets.json",
+      "PackagePath": "build\\ElsoProba.Simulator.PackageAssets.json"
+    },
+    {
+      "Id": "obj\\Debug\\net11.0-windows\\staticwebassets\\msbuild.ElsoProba.Simulator.Microsoft.AspNetCore.StaticWebAssets.targets",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.targets"
+    },
+    {
+      "Id": "obj\\Debug\\net11.0-windows\\staticwebassets\\msbuild.build.ElsoProba.Simulator.targets",
+      "PackagePath": "build\\ElsoProba.Simulator.targets"
+    },
+    {
+      "Id": "obj\\Debug\\net11.0-windows\\staticwebassets\\msbuild.buildMultiTargeting.ElsoProba.Simulator.targets",
+      "PackagePath": "buildMultiTargeting\\ElsoProba.Simulator.targets"
+    },
+    {
+      "Id": "obj\\Debug\\net11.0-windows\\staticwebassets\\msbuild.buildTransitive.ElsoProba.Simulator.targets",
+      "PackagePath": "buildTransitive\\ElsoProba.Simulator.targets"
+    }
+  ],
+  "ElementsToRemove": []
+}

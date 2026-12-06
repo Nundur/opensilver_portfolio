@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "6mYNgDy8Fco=",
+  "success": true,
+  "projectFilePath": "C:\\cuccaim\\projekteim\\opensilver\\ElsoProba\\ElsoProba\\ElsoProba.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Nandi\\.nuget\\packages\\microsoft.extensions.objectpool\\10.0.13\\microsoft.extensions.objectpool.10.0.13.nupkg.sha512",
+    "C:\\Users\\Nandi\\.nuget\\packages\\microsoft.jsinterop\\10.0.0\\microsoft.jsinterop.10.0.0.nupkg.sha512",
+    "C:\\Users\\Nandi\\.nuget\\packages\\opensilver\\3.4.1\\opensilver.3.4.1.nupkg.sha512",
+    "C:\\Users\\Nandi\\.nuget\\packages\\system.componentmodel.composition\\10.0.0\\system.componentmodel.composition.10.0.0.nupkg.sha512",
+    "C:\\Users\\Nandi\\.nuget\\packages\\system.security.cryptography.pkcs\\10.0.13\\system.security.cryptography.pkcs.10.0.13.nupkg.sha512",
+    "C:\\Users\\Nandi\\.nuget\\packages\\system.security.cryptography.xml\\10.0.13\\system.security.cryptography.xml.10.0.13.nupkg.sha512",
+    "C:\\Users\\Nandi\\.nuget\\packages\\system.servicemodel.primitives\\10.1.0\\system.servicemodel.primitives.10.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,12 @@
+-O0
+-v
+-g
+-fwasm-exceptions
+-s WASM_LEGACY_EXCEPTIONS=0
+-DDISABLE_PERFTRACING_LISTEN_PORTS=1
+-DLINK_ICALLS=1
+-DGEN_PINVOKE=1
+-emit-llvm
+"-IC:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\wasm\for-build"
+"-IC:\Program Files\dotnet\packs\Microsoft.NETCore.App.Runtime.Mono.browser-wasm\11.0.0\runtimes\browser-wasm\native\include\mono-2.0"
+"-IC:\Program Files\dotnet\packs\Microsoft.NETCore.App.Runtime.Mono.browser-wasm\11.0.0\runtimes\browser-wasm\native\include\wasm"

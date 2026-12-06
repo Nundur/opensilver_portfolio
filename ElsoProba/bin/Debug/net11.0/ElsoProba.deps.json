@@ -1,0 +1,324 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "ElsoProba/1.0.0": {
+        "dependencies": {
+          "OpenSilver": "3.4.1"
+        },
+        "runtime": {
+          "ElsoProba.dll": {}
+        }
+      },
+      "Microsoft.Extensions.ObjectPool/10.0.13": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.ObjectPool.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1326.50504",
+            "localPath": "Microsoft.Extensions.ObjectPool.dll"
+          }
+        }
+      },
+      "Microsoft.JSInterop/10.0.0": {
+        "runtime": {
+          "lib/net10.0/Microsoft.JSInterop.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.JSInterop.dll"
+          }
+        }
+      },
+      "OpenSilver/3.4.1": {
+        "dependencies": {
+          "Microsoft.JSInterop": "10.0.0",
+          "System.ComponentModel.Composition": "10.0.0",
+          "System.ServiceModel.Primitives": "10.1.0"
+        },
+        "runtime": {
+          "lib/net10.0/OpenSilver.Browser.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Browser.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Data.DataForm.Toolkit.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Data.DataForm.Toolkit.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Data.Input.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Data.Input.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Data.Toolkit.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Data.Toolkit.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Data.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Data.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.DataVisualization.Toolkit.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.DataVisualization.Toolkit.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Input.Toolkit.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Input.Toolkit.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Input.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Input.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Layout.Toolkit.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Layout.Toolkit.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Navigation.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Navigation.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Theming.Toolkit.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Theming.Toolkit.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.Toolkit.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.Toolkit.dll"
+          },
+          "lib/net10.0/OpenSilver.Controls.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Controls.dll"
+          },
+          "lib/net10.0/OpenSilver.Data.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Data.dll"
+          },
+          "lib/net10.0/OpenSilver.Expression.Effects.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Expression.Effects.dll"
+          },
+          "lib/net10.0/OpenSilver.Expression.Interactions.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Expression.Interactions.dll"
+          },
+          "lib/net10.0/OpenSilver.Interactivity.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.Interactivity.dll"
+          },
+          "lib/net10.0/OpenSilver.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "OpenSilver.dll"
+          },
+          "lib/net10.0/System.ComponentModel.Composition.Initialization.dll": {
+            "assemblyVersion": "3.4.1.0",
+            "fileVersion": "3.4.1.0",
+            "localPath": "System.ComponentModel.Composition.Initialization.dll"
+          }
+        },
+        "resources": {
+          "lib/net10.0/fr/OpenSilver.resources.dll": {
+            "locale": "fr",
+            "localPath": "fr/OpenSilver.resources.dll"
+          }
+        }
+      },
+      "System.ComponentModel.Composition/10.0.0": {
+        "runtime": {
+          "lib/net10.0/System.ComponentModel.Composition.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.52411",
+            "localPath": "System.ComponentModel.Composition.dll"
+          }
+        }
+      },
+      "System.Security.Cryptography.Pkcs/10.0.13": {
+        "runtime": {
+          "lib/net10.0/System.Security.Cryptography.Pkcs.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1326.50504",
+            "localPath": "System.Security.Cryptography.Pkcs.dll"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net10.0/System.Security.Cryptography.Pkcs.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1326.50504",
+            "localPath": "runtimes/win/lib/net10.0/System.Security.Cryptography.Pkcs.dll"
+          }
+        }
+      },
+      "System.Security.Cryptography.Xml/10.0.13": {
+        "dependencies": {
+          "System.Security.Cryptography.Pkcs": "10.0.13"
+        },
+        "runtime": {
+          "lib/net10.0/System.Security.Cryptography.Xml.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1326.50504",
+            "localPath": "System.Security.Cryptography.Xml.dll"
+          }
+        }
+      },
+      "System.ServiceModel.Primitives/10.1.0": {
+        "dependencies": {
+          "Microsoft.Extensions.ObjectPool": "10.0.13",
+          "System.Security.Cryptography.Xml": "10.0.13"
+        },
+        "runtime": {
+          "lib/net10.0/System.ServiceModel.Duplex.dll": {
+            "assemblyVersion": "10.1.0.0",
+            "fileVersion": "10.100.26.51601",
+            "localPath": "System.ServiceModel.Duplex.dll"
+          },
+          "lib/net10.0/System.ServiceModel.Primitives.dll": {
+            "assemblyVersion": "10.1.0.0",
+            "fileVersion": "10.100.26.51601",
+            "localPath": "System.ServiceModel.Primitives.dll"
+          },
+          "lib/net10.0/System.ServiceModel.Security.dll": {
+            "assemblyVersion": "10.1.0.0",
+            "fileVersion": "10.100.26.51601",
+            "localPath": "System.ServiceModel.Security.dll"
+          },
+          "lib/net10.0/System.ServiceModel.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.100.26.51601",
+            "localPath": "System.ServiceModel.dll"
+          }
+        },
+        "resources": {
+          "lib/net10.0/cs/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "cs",
+            "localPath": "cs/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/de/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "de",
+            "localPath": "de/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/es/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "es",
+            "localPath": "es/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/fr/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "fr",
+            "localPath": "fr/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/it/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "it",
+            "localPath": "it/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/ja/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "ja",
+            "localPath": "ja/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/ko/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "ko",
+            "localPath": "ko/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/pl/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "pl",
+            "localPath": "pl/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/pt-BR/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "pt-BR",
+            "localPath": "pt-BR/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/ru/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "ru",
+            "localPath": "ru/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/tr/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "tr",
+            "localPath": "tr/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/zh-Hans/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "zh-Hans",
+            "localPath": "zh-Hans/System.ServiceModel.Primitives.resources.dll"
+          },
+          "lib/net10.0/zh-Hant/System.ServiceModel.Primitives.resources.dll": {
+            "locale": "zh-Hant",
+            "localPath": "zh-Hant/System.ServiceModel.Primitives.resources.dll"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ElsoProba/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Extensions.ObjectPool/10.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NX3bhcc0WitPKAVc9Zfi8jeEPClhfEmobUJM4a4bkWhJcBt5IWg6lCrItUoFy4whLjU+atXktURYCweQlR7wfg==",
+      "path": "microsoft.extensions.objectpool/10.0.13",
+      "hashPath": "microsoft.extensions.objectpool.10.0.13.nupkg.sha512"
+    },
+    "Microsoft.JSInterop/10.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Qfs4KtmfMUQ/BtD4jdt753kiAa7frm1QVms8UHiFArOokoXBkBOOKE2N5APdt3BlAdTSFJNiuDFfgDzVq/3EZg==",
+      "path": "microsoft.jsinterop/10.0.0",
+      "hashPath": "microsoft.jsinterop.10.0.0.nupkg.sha512"
+    },
+    "OpenSilver/3.4.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vNgsG2r9tAkZ2ws+uyhZhFvvorK/R7JYCmEdS7xKcKd5tSGUfSe3aan6uWHTXS4bVRDMEhLSmtHOck1qMb0kTw==",
+      "path": "opensilver/3.4.1",
+      "hashPath": "opensilver.3.4.1.nupkg.sha512"
+    },
+    "System.ComponentModel.Composition/10.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mRm09VxzL7aAErZzjBnX4Kag1kCWFbHiA1xdl2jQi9Dc9zeAcqXV4KC8VHe0kk8VSRMtNDlYLOnw6BiZiZ7pUA==",
+      "path": "system.componentmodel.composition/10.0.0",
+      "hashPath": "system.componentmodel.composition.10.0.0.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Pkcs/10.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-a+EovgC1fBnwdlQ6cn3j4JFBfKqiFaFvoAhjisOoSvazLAcIznaBzPQP0oYnvccmeXfqUH1KebVZOxSeH6rMaw==",
+      "path": "system.security.cryptography.pkcs/10.0.13",
+      "hashPath": "system.security.cryptography.pkcs.10.0.13.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Xml/10.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-v6/GHhLaHkuN/ISgbKzBeyC7TP7S6Qm/dVyKA+p0ay9nlJyLif+spozjAGclY/FRIv2TC+KNQCo7dSNmupvWtQ==",
+      "path": "system.security.cryptography.xml/10.0.13",
+      "hashPath": "system.security.cryptography.xml.10.0.13.nupkg.sha512"
+    },
+    "System.ServiceModel.Primitives/10.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aFwU1C7xHmHKGt06PMMmaPWIn3RIP/kmF7WuazlTgSMbwDYXW4wIymax+KZegm2VWWljerevIY6m8EW/F/s1rg==",
+      "path": "system.servicemodel.primitives/10.1.0",
+      "hashPath": "system.servicemodel.primitives.10.1.0.nupkg.sha512"
+    }
+  }
+}
