@@ -1,0 +1,16 @@
+# .NET build mappák
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio és ideiglenes fájlok
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.log
+[Tt]est[Rr]esults/
+
+# OS és szerkesztő apróságok
+.DS_Store
+Thumbs.db
