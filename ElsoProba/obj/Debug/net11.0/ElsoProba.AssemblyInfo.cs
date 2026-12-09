@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ElsoProba")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fatal: not a git repository (or any of the parent directories): .git")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+47e8012b-dirty")]
 [assembly: System.Reflection.AssemblyProductAttribute("ElsoProba")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ElsoProba")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

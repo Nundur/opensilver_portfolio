@@ -1,4 +1,4 @@
-// <OpenSilver><XamlHash>242C7446432677556FEC1EAC0057BE72</XamlHash><CompilationDate>12/06/2026 01:23:05</CompilationDate></OpenSilver>
+// <OpenSilver><XamlHash>F29BDD206B6F1B78D7D9E63B2781D8E4</XamlHash><CompilationDate>12/09/2026 01:25:53</CompilationDate></OpenSilver>
 
 
 
@@ -93,37 +93,68 @@ return component;
 
     private static global::System.Windows.Controls.Image New_image1(global::OpenSilver.Internal.Xaml.Context.XamlContext xamlContext3)
 {
-#line (10, 10) - (10, 10) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
+#line (10, 14) - (10, 14) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
 var image1 = global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_WriteStartObject(xamlContext3, new global::System.Windows.Controls.Image());
 #line default
 global::OpenSilver.Internal.Xaml.XamlDesignerBridge.SetPathInXaml(image1, "0.0.0");
 global::OpenSilver.Internal.Xaml.XamlDesignerBridge.SetFilePath(image1, @"C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml");
-global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_SetConnectionId(xamlContext3, 0, image1);
-image1.SetValue(global::System.Windows.FrameworkElement.NameProperty, "BOBBY");
-global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_RegisterName(xamlContext3, @"BOBBY", image1);
-#line (10, 16) - (10, 16) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
-((global::System.Windows.Controls.Image)image1).Source = new global::System.Windows.Media.Imaging.BitmapImage(new global::System.Uri(@"/ElsoProba;component/Assets/Images/bobby_gifs/bobby_balra_megy.gif", global::System.UriKind.Relative));
+global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_SetConnectionId(xamlContext3, 2, image1);
+global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_SetConnectionId(xamlContext3, 3, image1);
+image1.SetValue(global::System.Windows.FrameworkElement.NameProperty, "Hatter");
+global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_RegisterName(xamlContext3, @"Hatter", image1);
+#line (10, 20) - (10, 20) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
+((global::System.Windows.Controls.Image)image1).Source = new global::System.Windows.Media.Imaging.BitmapImage(new global::System.Uri(@"/ElsoProba;component/Assets/Images/portfolio_layout.png", global::System.UriKind.Relative));
 #line default
-#line (10, 92) - (10, 92) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
-global::System.Windows.Controls.Canvas.SetLeft(image1, 88D);
-#line default
-#line (10, 109) - (10, 109) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
-global::System.Windows.Controls.Canvas.SetTop(image1, 140D);
+#line (10, 111) - (10, 111) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
+((global::System.Windows.FrameworkElement)image1).Width = 2100D;
 #line default
 global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_WriteEndObject(xamlContext3);
 return image1;
 }
 
 
+private static global::System.Windows.Controls.Image New_image2(global::OpenSilver.Internal.Xaml.Context.XamlContext xamlContext4)
+{
+#line (11, 14) - (11, 14) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
+var image2 = global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_WriteStartObject(xamlContext4, new global::System.Windows.Controls.Image());
+#line default
+global::OpenSilver.Internal.Xaml.XamlDesignerBridge.SetPathInXaml(image2, "0.0.1");
+global::OpenSilver.Internal.Xaml.XamlDesignerBridge.SetFilePath(image2, @"C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml");
+global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_SetConnectionId(xamlContext4, 4, image2);
+image2.SetValue(global::System.Windows.FrameworkElement.NameProperty, "BOBBY");
+global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_RegisterName(xamlContext4, @"BOBBY", image2);
+#line (11, 20) - (11, 20) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
+((global::System.Windows.Controls.Image)image2).Source = new global::System.Windows.Media.Imaging.BitmapImage(new global::System.Uri(@"/ElsoProba;component/Assets/Images/bobby_gifs/bobby_balra_megy.gif", global::System.UriKind.Relative));
+#line default
+#line (11, 96) - (11, 96) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
+global::System.Windows.Controls.Canvas.SetLeft(image2, 88D);
+#line default
+#line (11, 113) - (11, 113) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
+global::System.Windows.Controls.Canvas.SetTop(image2, 140D);
+#line default
+#line (11, 130) - (11, 130) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
+((global::System.Windows.FrameworkElement)image2).Width = 60D;
+#line default
+global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_WriteEndObject(xamlContext4);
+return image2;
+}
+
+
 private static global::System.Windows.Controls.Canvas New_canvas1(global::OpenSilver.Internal.Xaml.Context.XamlContext xamlContext2)
 {
-#line (9, 4) - (9, 4) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
+#line (9, 8) - (9, 8) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
 var canvas1 = global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_WriteStartObject(xamlContext2, new global::System.Windows.Controls.Canvas());
 #line default
 global::OpenSilver.Internal.Xaml.XamlDesignerBridge.SetPathInXaml(canvas1, "0.0");
 global::OpenSilver.Internal.Xaml.XamlDesignerBridge.SetFilePath(canvas1, @"C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml");
+global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_SetConnectionId(xamlContext2, 0, canvas1);
+canvas1.SetValue(global::System.Windows.FrameworkElement.NameProperty, "MyCanvas");
+global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_RegisterName(xamlContext2, @"MyCanvas", canvas1);
+global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_SetConnectionId(xamlContext2, 1, canvas1);
 var image1 = New_image1(xamlContext2);
 ((global::System.Collections.IList)((global::System.Windows.Controls.Panel)canvas1).Children).Add(image1);
+var image2 = New_image2(xamlContext2);
+((global::System.Collections.IList)((global::System.Windows.Controls.Panel)canvas1).Children).Add(image2);
 global::OpenSilver.Internal.Xaml.RuntimeHelpers.XamlContext_WriteEndObject(xamlContext2);
 return canvas1;
 }
@@ -142,6 +173,8 @@ partial class MainWindow :
 {
 
 #pragma warning disable 169, 649, 0628 // Prevents warning CS0169 ('field ... is never used'), CS0649 ('field ... is never assigned to, and will always have its default value null'), and CS0628 ('member : new protected member declared in sealed class')
+internal global::System.Windows.Controls.Canvas @MyCanvas;
+internal global::System.Windows.Controls.Image @Hatter;
 internal global::System.Windows.Controls.Image @BOBBY;
 #pragma warning restore 169, 649, 0628
 
@@ -169,6 +202,18 @@ internal global::System.Windows.Controls.Image @BOBBY;
             switch (componentId)
             {
                 case 0:
+                    this.@MyCanvas = ((global::System.Windows.Controls.Canvas)(target));
+                    return;
+                case 1:
+                    ((global::System.Windows.Controls.Canvas)(target)).SizeChanged += this.CenterImage;
+                    return;
+                case 2:
+                    ((global::System.Windows.Controls.Image)(target)).SizeChanged += this.CenterImage;
+                    return;
+                case 3:
+                    this.@Hatter = ((global::System.Windows.Controls.Image)(target));
+                    return;
+                case 4:
                     this.@BOBBY = ((global::System.Windows.Controls.Image)(target));
                     return;
             }

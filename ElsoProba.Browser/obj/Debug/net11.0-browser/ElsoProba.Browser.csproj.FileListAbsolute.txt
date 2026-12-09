@@ -275,6 +275,7 @@ C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-b
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\ElsoProba.Browser.AssemblyInfo.cs
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\ElsoProba.Browser.csproj.CoreCompileInputs.cache
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\ElsoProba.Browser.MvcApplicationPartsAssemblyInfo.cache
+C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\ElsoProba.Browser.sourcelink.json
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\rjimswa.dswa.cache.json
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\rjsmrazor.dswa.cache.json
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\rjsmcshtml.dswa.cache.json
@@ -286,10 +287,10 @@ C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-b
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\wasm\for-build\icall-table.h
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\wasm\for-build\m2n_cache.txt
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\wasm\for-build\emcc-compile.rsp
-C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\wasm\for-build\corebindings.o
-C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\wasm\for-build\pinvoke.o
-C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\wasm\for-build\runtime.o
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\wasm\for-build\driver.o
+C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\wasm\for-build\pinvoke.o
+C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\wasm\for-build\corebindings.o
+C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\wasm\for-build\runtime.o
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\wasm\for-build\emcc-link.rsp
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\wasm\for-build\dotnet.native.wasm
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\wasm\for-build\dotnet.native.js
@@ -547,9 +548,8 @@ C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-b
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\wasm-bootjson-build.complete.stamp
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\hbo3rh5z2x-{0}-wkzlyf0kf5-wkzlyf0kf5.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\uqi0k1c9zt-{0}-tchfgznwy8-tchfgznwy8.gz
-C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\jzvgvj5q24-{0}-hxs8a3fwlb-hxs8a3fwlb.gz
+C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\jzvgvj5q24-{0}-q1qs1zfo7y-q1qs1zfo7y.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\kai4klqgph-{0}-j0szvcvc94-j0szvcvc94.gz
-C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\49tz0baibf-{0}-xba77kcp1r-xba77kcp1r.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\tncrteoabo-{0}-5k9ssfjujr-5k9ssfjujr.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\wgxxiclhef-{0}-44fkuqtwkm-44fkuqtwkm.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\ib5v9jar3n-{0}-b3hjh1ydnk-b3hjh1ydnk.gz
@@ -562,7 +562,7 @@ C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-b
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\2ootp9silp-{0}-v2oda5idal-v2oda5idal.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\578c29zz9a-{0}-ldl9n57ejg-ldl9n57ejg.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\jpsg8p4gww-{0}-cx1izde5gg-cx1izde5gg.gz
-C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\97lbbysgs3-{0}-k685u902r0-k685u902r0.gz
+C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\97lbbysgs3-{0}-pr2ehqn1qa-pr2ehqn1qa.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\aef6ikmn4g-{0}-q3xy1uk4yb-q3xy1uk4yb.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\6s0nz7atqn-{0}-cib096z7rw-cib096z7rw.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\71ufllvt3x-{0}-72mifddv5o-72mifddv5o.gz
@@ -795,7 +795,7 @@ C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-b
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\wxjw6virz0-{0}-co8az3jtr9-co8az3jtr9.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\szuj84tp0r-{0}-sz4ghvrgd1-sz4ghvrgd1.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\txymb5qhea-{0}-ltv7xfboaf-ltv7xfboaf.gz
-C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\sua6qk77vg-{0}-9buvjtc40b-9buvjtc40b.gz
+C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\sua6qk77vg-{0}-9xrd3npf6o-9xrd3npf6o.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\gcd5lfdgxl-{0}-qw60curcp7-qw60curcp7.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\q259mopcxv-{0}-coy5ks9z0r-coy5ks9z0r.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\l02suqfoc5-{0}-herm4javt7-herm4javt7.gz
@@ -816,7 +816,7 @@ C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-b
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\ewznlcnkf5-{0}-5lgyv9xn0b-5lgyv9xn0b.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\wlbvlw8jnb-{0}-xyuimhy3ww-xyuimhy3ww.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\tz8s1n2duh-{0}-h0en30vv0c-h0en30vv0c.gz
-C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\edp9xdjh5k-{0}-k1shyblgs7-k1shyblgs7.gz
+C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\edp9xdjh5k-{0}-ffor0met4l-ffor0met4l.gz
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\staticwebassets.build.json
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\staticwebassets.build.json.cache
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\staticwebassets.development.json
@@ -827,6 +827,7 @@ C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-b
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\refint\ElsoProba.Browser.dll
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\ElsoProba.Browser.pdb
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\ref\ElsoProba.Browser.dll
-C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\nix9nfjk0o-{0}-6sz961p8rj-6sz961p8rj.gz
-C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\lmo60e8179-{0}-c05ovvnnxc-c05ovvnnxc.gz
-C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\ugcwpbejvs-{0}-catx38o2g2-catx38o2g2.gz
+C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\49tz0baibf-{0}-2zy9y1ivci-2zy9y1ivci.gz
+C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\nix9nfjk0o-{0}-qm95bm9aya-qm95bm9aya.gz
+C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\lmo60e8179-{0}-lhd6kypgsl-lhd6kypgsl.gz
+C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Browser\obj\Debug\net11.0-browser\compressed\ugcwpbejvs-{0}-nj1e3jkkzg-nj1e3jkkzg.gz

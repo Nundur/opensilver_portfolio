@@ -53,6 +53,17 @@ namespace ElsoProba
                     break;
             }
         }
+        private void CenterImage(object sender, SizeChangedEventArgs e)
+        {
+            if (MyCanvas.ActualWidth > 0 && Hatter.ActualWidth > 0)
+            {
+                double left = (MyCanvas.ActualWidth - Hatter.ActualWidth) / 2;
+                double top = (MyCanvas.ActualHeight - Hatter.ActualHeight) / 2;
+
+                Canvas.SetLeft(Hatter, left);
+                //Canvas.SetTop(Hatter, top);
+            }
+        }
 
         private void jatekTimerEvent(object sender, EventArgs e)
         {
@@ -94,12 +105,12 @@ namespace ElsoProba
             switch (e.Key)
             {
                 case Key.W:
-                    if(!fel) BOBBY.Source = (ImageSource)converter.ConvertFrom(new Uri("/ElsoProba;component/Assets/Images/bobby_gifs/bobby_fel_megy.gif", UriKind.Relative));
+                    if (!fel) BOBBY.Source = (ImageSource)converter.ConvertFrom(new Uri("/ElsoProba;component/Assets/Images/bobby_gifs/bobby_fel_megy.gif", UriKind.Relative));
                     fel = true;
                     break;
                 case Key.S:
                     if (!le) BOBBY.Source = (ImageSource)converter.ConvertFrom(new Uri("/ElsoProba;component/Assets/Images/bobby_gifs/bobby_le_megy.gif", UriKind.Relative));
-                    
+
                     le = true;
                     break;
                 case Key.A:

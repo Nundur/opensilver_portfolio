@@ -51,6 +51,7 @@ C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\obj\Debug\net11.0\ElsoProba
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\obj\Debug\net11.0\ElsoProba.AssemblyInfoInputs.cache
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\obj\Debug\net11.0\ElsoProba.AssemblyInfo.cs
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\obj\Debug\net11.0\ElsoProba.csproj.CoreCompileInputs.cache
+C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\obj\Debug\net11.0\ElsoProba.sourcelink.json
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\obj\Debug\net11.0\ElsoProba.csproj.Up2Date
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\obj\Debug\net11.0\ElsoProba.dll
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\obj\Debug\net11.0\refint\ElsoProba.dll

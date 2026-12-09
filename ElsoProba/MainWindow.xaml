@@ -6,7 +6,8 @@
  xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
  mc:Ignorable="d" Foreground="Black">
 
-  <Canvas>
-        <Image Source="/ElsoProba;component/Assets/Images/bobby_gifs/bobby_balra_megy.gif" Canvas.Left="88" Canvas.Top="140" x:Name="BOBBY"/>
-  </Canvas>
+      <Canvas x:Name="MyCanvas" SizeChanged="CenterImage">
+            <Image Source="/ElsoProba;component/Assets/Images/portfolio_layout.png" SizeChanged="CenterImage" Width="2100" x:Name="Hatter"/>
+            <Image Source="/ElsoProba;component/Assets/Images/bobby_gifs/bobby_balra_megy.gif" Canvas.Left="88" Canvas.Top="140" Width="60" x:Name="BOBBY"/>
+      </Canvas>
 </Window>

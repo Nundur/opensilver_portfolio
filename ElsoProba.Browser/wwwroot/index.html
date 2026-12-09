@@ -1,10 +1,18 @@
 ﻿<!DOCTYPE html>
 <html>
+
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
     <title>ElsoProba</title>
     <base href="/" />
+    <style>
+        img {
+            image-rendering: pixelated;
+            image-rendering: crisp-edges;
+            /* Fallback for older browsers */
+        }
+    </style>
     <script>
         (function () {
             const style = document.createElement('link');
@@ -15,6 +23,7 @@
         })();
     </script>
 </head>
+
 <body>
     <div id="app">
         <div class="loading-indicator-wrapper">
@@ -39,7 +48,8 @@
             </div>
         </div>
     </div>
-    <div id="opensilver-root" style="position: relative; width: 100%; height: 100%; overflow-x: hidden; overflow-y: hidden"></div>
+    <div id="opensilver-root"
+        style="position: relative; width: 100%; height: 100%; overflow-x: hidden; overflow-y: hidden"></div>
 
     <script>
         (function () {
@@ -56,4 +66,5 @@
         })();
     </script>
 </body>
+
 </html>

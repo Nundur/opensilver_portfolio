@@ -98,6 +98,7 @@ C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Simulator\obj\Debug\net11.0
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Simulator\obj\Debug\net11.0-windows\ElsoProba.Simulator.AssemblyInfoInputs.cache
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Simulator\obj\Debug\net11.0-windows\ElsoProba.Simulator.AssemblyInfo.cs
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Simulator\obj\Debug\net11.0-windows\ElsoProba.Simulator.csproj.CoreCompileInputs.cache
+C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Simulator\obj\Debug\net11.0-windows\ElsoProba.Simulator.sourcelink.json
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Simulator\obj\Debug\net11.0-windows\rjimswa.dswa.cache.json
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Simulator\obj\Debug\net11.0-windows\rjsmrazor.dswa.cache.json
 C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba.Simulator\obj\Debug\net11.0-windows\rjsmcshtml.dswa.cache.json

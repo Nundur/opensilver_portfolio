@@ -1,4 +1,4 @@
-// <OpenSilver><XamlHash>242C7446432677556FEC1EAC0057BE72</XamlHash><CompilationDate>12/06/2026 02:09:04</CompilationDate></OpenSilver>
+// <OpenSilver><XamlHash>F29BDD206B6F1B78D7D9E63B2781D8E4</XamlHash><CompilationDate>12/09/2026 01:33:08</CompilationDate></OpenSilver>
 
 
 
@@ -93,7 +93,13 @@ partial class MainWindow :
 {
 
 #pragma warning disable 169, 649, 0628 // Prevents warning CS0169 ('field ... is never used'), CS0649 ('field ... is never assigned to, and will always have its default value null'), and CS0628 ('member : new protected member declared in sealed class')
-#line (10, 10) - (10, 15) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
+#line (9, 8) - (9, 13) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
+internal global::System.Windows.Controls.Canvas @MyCanvas;
+#line default
+#line (10, 14) - (10, 19) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
+internal global::System.Windows.Controls.Image @Hatter;
+#line default
+#line (11, 14) - (11, 19) 65536 "C:\cuccaim\projekteim\opensilver\ElsoProba\ElsoProba\MainWindow.xaml"
 internal global::System.Windows.Controls.Image @BOBBY;
 #line default
 #pragma warning restore 169, 649, 0628
